@@ -1,0 +1,28 @@
+{
+  "mqtt": {
+    "broker": "broker.hivemq.com",
+    "port": 1883,
+    "topics": {
+      "motion": "home/sensors/motion",
+      "door": "home/sensors/door",
+      "temperature": "home/sensors/temperature",
+      "smoke": "home/sensors/smoke",
+      "humidity": "home/sensors/humidity"
+    }
+  },
+  "http_api": {
+    "endpoint": "http://localhost:5000/api/sensors",
+    "timeout": 5
+  },
+  "thresholds": {
+    "temperature_max": 30.0,
+    "temperature_min": 10.0,
+    "humidity_max": 70.0,
+    "humidity_min": 30.0
+  },
+  "alerts": {
+    "enable_sound": false,
+    "enable_email": false,
+    "email_recipients": []
+  }
+}
